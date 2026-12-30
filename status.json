@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "checked": "2026-12-30T03:31:56Z",
+ "systems": [
+  {
+   "key": "iOS",
+   "version": "27.3.1",
+   "build": "24C101",
+   "released": "2026-12-21",
+   "signed": 35
+  },
+  {
+   "key": "iPadOS",
+   "version": "27.3.1",
+   "build": "24C101",
+   "released": "2026-12-21",
+   "signed": 52
+  },
+  {
+   "key": "macOS",
+   "version": "27.3.1",
+   "build": "26C91",
+   "released": "2026-12-21"
+  },
+  {
+   "key": "visionOS",
+   "version": "27.3.1",
+   "build": "24N340",
+   "released": "2026-12-21"
+  }
+ ],
+ "timeline": [
+  {
+   "version": "27.3.1",
+   "build": "24C101",
+   "released": "2026-12-21",
+   "url": "/p/latest-ios.html"
+  },
+  {
+   "version": "27.3",
+   "build": "24C69",
+   "released": "2026-12-14",
+   "url": null
+  },
+  {
+   "version": "27.2.1",
+   "build": "24B156",
+   "released": "2026-11-09",
+   "url": null
+  },
+  {
+   "version": "27.2",
+   "build": "24B119",
+   "released": "2026-10-26",
+   "url": null
+  },
+  {
+   "version": "27.1",
+   "build": "24A94425",
+   "released": "2026-10-22",
+   "url": null
+  }
+ ]
+}
