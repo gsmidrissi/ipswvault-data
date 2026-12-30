@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "checked": "2026-12-30T03:36:15Z",
+ "checked": "2026-12-30T08:21:29Z",
  "systems": [
   {
    "key": "iOS",
@@ -60,5 +60,15 @@
    "released": "2026-10-22",
    "url": null
   }
- ]
+ ],
+ "links": {
+  "swept_at": "2026-12-30T08:04:36Z",
+  "cycle_days": 14,
+  "urls": 6238,
+  "checked_in_cycle": 105,
+  "gone": 0,
+  "unverified": 1,
+  "inside_cycle": false,
+  "all_resolve": false
+ }
 }
